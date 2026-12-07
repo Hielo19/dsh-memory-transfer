@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory transfer",
+    "description": "Export selected conversations as a portable ZIP from a Settings page and import them on another computer. A sidebar-footer button imports an archive directly. Header working directories that do not exist locally are rewritten, so imported conversations open and continue normally.",
+    "detail": "docs/DETAIL.md"
+  }
+}
