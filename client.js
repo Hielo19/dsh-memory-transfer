@@ -1,9 +1,8 @@
 /**
  * memory-transfer Client half.
  *
- * - A hover action on every Session row exports that conversation.
- * - A sidebar-footer action imports an archive.
  * - A Settings section lists conversations, exports the selected ones, and imports.
+ * - A sidebar-footer action imports an archive directly.
  * - A root overlay reports the outcome.
  */
 

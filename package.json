@@ -2,7 +2,7 @@
   "name": "@local/dsh-memory-transfer",
   "version": "1.0.0",
   "private": true,
-  "description": "Export a conversation as a transferable archive and import it on another computer.",
+  "description": "Export selected conversations as a transferable archive from Settings, and import them on another computer.",
   "type": "module",
   "exports": {
     ".": "./index.js",
